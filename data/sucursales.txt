@@ -1,0 +1,4 @@
+SUC-UIO|Matriz Quito Norte|Quito|Av. 10 de Agosto N34-120 y Naciones Unidas|022456789|2026-11-01T08:30:00|true
+SUC-GYE|Agencia Guayaquil Centro|Guayaquil|Av. 9 de Octubre 415 y Boyacá|042345678|2026-11-01T08:30:00|true
+SUC-CUE|Agencia Cuenca Sur|Cuenca|Av. Remigio Crespo 2-45 y Agustín Cueva|072812345|2026-11-01T08:30:00|true
+SUC-AMB|Agencia Ambato Terminal|Ambato|Av. Cevallos 12-30 y Montalvo|032421234|2026-11-01T08:30:00|true

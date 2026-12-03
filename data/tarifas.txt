@@ -1,0 +1,6 @@
+TAR-001|RUT-UIO-GYE|4.50|1.25|Tarifa demo estándar Quito - Guayaquil|2026-11-01T09:15:00|true
+TAR-002|RUT-GYE-UIO|4.50|1.25|Tarifa demo estándar Guayaquil - Quito|2026-11-01T09:15:00|true
+TAR-003|RUT-UIO-CUE|5.00|1.35|Tarifa demo estándar Quito - Cuenca|2026-11-01T09:15:00|true
+TAR-004|RUT-CUE-UIO|5.00|1.35|Tarifa demo estándar Cuenca - Quito|2026-11-01T09:15:00|true
+TAR-005|RUT-UIO-AMB|3.00|0.85|Tarifa demo corta distancia Quito - Ambato|2026-11-01T09:15:00|true
+TAR-006|RUT-GYE-CUE|3.75|1.05|Tarifa demo regional Guayaquil - Cuenca|2026-11-01T09:15:00|true

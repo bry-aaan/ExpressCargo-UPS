@@ -1,0 +1,4 @@
+1712345678|Ana Lucía|Torres Villacís|0994567890|Av. Eloy Alfaro N40-210|Quito|ana.torres@correo.ec|2026-11-02T10:00:00|true
+0923456789|Luis Eduardo|Viteri Zambrano|0985678901|Cdla. Urdesa Central, Calle 4ta|Guayaquil|luis.viteri@correo.ec|2026-11-02T10:00:00|true
+0104567890|Sofía Valeria|Morales Ordóñez|0976789012|Calle Larga 7-18 y Luis Cordero|Cuenca|sofia.morales@correo.ec|2026-11-02T10:00:00|true
+1805678901|Diego Alejandro|Salazar Núñez|0967890123|Av. Miraflores y Las Dalias|Ambato|diego.salazar@correo.ec|2026-11-02T10:00:00|true

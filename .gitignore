@@ -1,0 +1,21 @@
+# Compilados de Java y Eclipse
+bin/
+*.class
+*.jar
+*.war
+*.ear
+
+# Configuración temporal del IDE
+.metadata/
+.recommenders/
+*.tmp
+*.bak
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

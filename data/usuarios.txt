@@ -1,0 +1,3 @@
+admin|admin123|ADMINISTRADOR|1710011223|Carlos Andrés|Mendoza Ríos|0991122334|admin@expresscargo.ec|2026-11-01T08:00:00|true
+ventanilla|vent123|VENTANILLA|1722334455|María Fernanda|López Cevallos|0982233445|ventanilla@expresscargo.ec|2026-11-01T08:00:00|true
+despacho|desp123|DESPACHO|1733445566|Jorge Eduardo|Paredes Quiñónez|0973344556|despacho@expresscargo.ec|2026-11-01T08:00:00|true
